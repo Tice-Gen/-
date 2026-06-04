@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://yo5gkxhqqrgq"
+path="res://.godot/imported/R A I N.mp3-838189a84f7e60a7d669f60a0c72330f.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/nature/R A I N.mp3"
+dest_files=["res://.godot/imported/R A I N.mp3-838189a84f7e60a7d669f60a0c72330f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

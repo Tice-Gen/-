@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dex00ysn108on"
+path="res://.godot/imported/water noise.mp3-7bb840d19df17ad203eaf259e86cd1f5.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/nature/water noise.mp3"
+dest_files=["res://.godot/imported/water noise.mp3-7bb840d19df17ad203eaf259e86cd1f5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

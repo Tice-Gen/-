@@ -1,0 +1,7 @@
+.godot/
+build/
+.import/
+export_presets.cfg.bak
+desktop.ini
+Thumbs.db
+.DS_Store
